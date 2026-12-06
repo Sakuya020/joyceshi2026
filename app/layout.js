@@ -27,7 +27,7 @@ const untitledSerif = localFont({
 export const metadata = {
   title: "Joyce Shi",
   description:
-    "Joyce Shi / joyceshi / designer / graphic design / Joyce Shi design / brand designer / art direction / designer based in New York / G Axis Press",
+    "Joyce Shi is an award-winning design director & independent publisher based in New York working across brand & campaign system, print & editorial design and digital design. ",
   icons: {
     icon: "/icon.svg",
   },
